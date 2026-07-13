@@ -1,0 +1,8 @@
+speechrecognition>=3.10.0
+pyaudio>=0.2.13
+edge-tts>=6.1.9
+pygame>=2.5.2
+ollama>=0.3.0
+pyautogui>=0.9.54
+rapidfuzz>=3.6.1
+pywhatkit>=5.4
